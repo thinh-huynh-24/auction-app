@@ -9,6 +9,14 @@
 	<body>
 		<h1>Đây là hompage</h1>
 
+		<!-- Ví dụ sử dụng component NFT-style -->
+		<script type="module" src="./components/product-card.js"></script>
+		<div style="display:flex; gap:16px; flex-wrap:wrap; margin-top:16px">
+			<product-card image="https://i.pinimg.com/736x/91/69/8d/91698d0a8419670bc940525a75275038.jpg" label="CURRENT BID" price="1.000.000" currency="vnđ" time="1D, 5H LEFT"></product-card>
+			<product-card image="https://i.imgur.com/your-dog-image-here.jpg" label="CURRENT BID" price="850.000" currency="vnđ" time="12H LEFT"></product-card>
+			<product-card image="https://i.imgur.com/your-art-image-here.jpg" label="CURRENT BID" price="5.500.000" currency="vnđ" time="2D, 3H LEFT"></product-card>
+		</div>
+
 		<script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>
